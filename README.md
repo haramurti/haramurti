@@ -12,7 +12,7 @@
 <p><a href="https://github.com/haramurti">GitHub</a> &nbsp;·&nbsp; <a href="https://mate-blog.bccdev.id">Website</a></p>
 </td>
 <td width="36%" valign="middle" align="center">
-<img src="<img width="736" height="1308" alt="image" src="https://github.com/user-attachments/assets/59a1411e-f451-479e-85cb-65a2afc1fdd6" />
+<img src="https://github.com/user-attachments/assets/59a1411e-f451-479e-85cb-65a2afc1fdd6" />
 <img width="736" height="1308" alt="image" src="https://github.com/user-attachments/assets/8bc0db2a-4cfe-4818-ab60-4b82f5c8e32b" />
 " width="180" alt="Neval Harimurti GitHub avatar" />
 </td>
